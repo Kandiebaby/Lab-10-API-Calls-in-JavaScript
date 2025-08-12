@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+    margin: 0;
+    padding: 0;
+    color: rgb(236, 139, 14);
+}
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 5px;
+}
+h1, h2 {
+    text-align: center;
+    color: darkslateblue;
+}
+
+button {
+    background-color: darkslateblue;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: rgb(10, 1, 74);
+}
+
+form {
+    background: rgb(90, 3, 239);
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #2d2d2d;
+    border-radius: 5px;
+
+}
+
+#output, #postOutput, #updateOutput {
+    background: #e7f3fe;
+    border: 1px solid #b3d4fc;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
